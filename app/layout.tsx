@@ -29,6 +29,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <Link href="/">Intro</Link>
       <Link href="/sobre">Sobre</Link>
       <Link href="/contador">contador</Link>
+      <Link href="/Input">Input</Link>
+      <Link href="/Relogio">Relogio</Link>
+      <Link href="/ContadorPersonalizado">ContadorPersonalizado</Link>
     </nav>
 
   </header>
@@ -37,7 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         
-        <footer>DIW</footer>
+        <footer>DIW 2026</footer>
 
       </body>
     </html>
